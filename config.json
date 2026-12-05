@@ -1,5 +1,6 @@
 ﻿{
 	"version" : "0.2",
+	"modManagerVersion" : ">=1.2",
 	"author" : "cech12",
 	
 	"name" :  {
